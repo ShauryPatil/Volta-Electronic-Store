@@ -82,12 +82,6 @@ Features:
 
 ## Installation
 
-Clone the repository:
-
-```bash
-git clone https://github.com/your-username/volta.git
-```
-
 Navigate to the project directory:
 
 ```bash
@@ -122,18 +116,6 @@ npm run build
 | Shop  | Complete product catalog with filters              |
 | About | Company information and team details               |
 | Cart  | Shopping cart and order summary                    |
-
----
-
-## Future Enhancements
-
-* User Authentication
-* Product Search
-* Wishlist Functionality
-* Backend Integration
-* Database Connectivity
-* Payment Gateway
-* Order Tracking
 
 ---
 
